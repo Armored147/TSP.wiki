@@ -10,4 +10,4 @@ Para este proyecto dividimos las opciones entre:
 Los algoritmos exactos emplean modelos matemáticos, mientras que los algoritmos aproximados encuentran soluciones utilizando heurísticas, metaheurísticas y mejoras iterativas.
 
 ### Aloritmos exactos
-* Ramificación y Acotación(Branch and Bound)
+* ## Ramificación y Acotación(Branch and Bound)
