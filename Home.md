@@ -1,5 +1,5 @@
-TSP
-###Planteamiento
+### Proyecto resolución TSP
+### Planteamiento
 ![image](https://github.com/Armored147/TSP/assets/88865356/523fe731-b5e3-41f4-ac15-5f3ac036b753)
 Para este proyecto dividimos las opciones entre:
 * Algoritmos exactos
